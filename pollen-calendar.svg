@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="222" viewBox="0 0 492 222">
+  <title>主な花粉の年間カレンダー</title>
+  <rect width="492" height="222" rx="12" fill="#fff"/>
+  <g font-family="sans-serif" font-size="13" font-weight="700" fill="#382b30">
+    <text x="120" y="25" text-anchor="middle">1月</text>
+    <text x="150" y="25" text-anchor="middle">2月</text>
+    <text x="180" y="25" text-anchor="middle">3月</text>
+    <text x="210" y="25" text-anchor="middle">4月</text>
+    <text x="240" y="25" text-anchor="middle">5月</text>
+    <text x="270" y="25" text-anchor="middle">6月</text>
+    <text x="300" y="25" text-anchor="middle">7月</text>
+    <text x="330" y="25" text-anchor="middle">8月</text>
+    <text x="360" y="25" text-anchor="middle">9月</text>
+    <text x="390" y="25" text-anchor="middle">10月</text>
+    <text x="420" y="25" text-anchor="middle">11月</text>
+    <text x="450" y="25" text-anchor="middle">12月</text>
+    <text x="12" y="55">カバノキ科</text>
+    <text x="12" y="82">スギ</text>
+    <text x="12" y="109">ヒノキ</text>
+    <text x="12" y="136">イネ科</text>
+    <text x="12" y="163">ブタクサ</text>
+    <text x="12" y="190">ヨモギ</text>
+  </g>
+  <g stroke="#eadde1">
+    <path d="M105 34v165"/>
+    <path d="M135 34v165"/>
+    <path d="M165 34v165"/>
+    <path d="M195 34v165"/>
+    <path d="M225 34v165"/>
+    <path d="M255 34v165"/>
+    <path d="M285 34v165"/>
+    <path d="M315 34v165"/>
+    <path d="M345 34v165"/>
+    <path d="M375 34v165"/>
+    <path d="M405 34v165"/>
+    <path d="M435 34v165"/>
+    <path d="M465 34v165"/>
+  </g>
+  <rect x="118.5" y="44" width="107" height="13" rx="5" fill="#315c7c"/>
+  <rect x="135" y="71" width="107" height="13" rx="5" fill="#315c7c"/>
+  <rect x="178.5" y="98" width="77" height="13" rx="5" fill="#315c7c"/>
+  <rect x="195" y="125" width="210" height="13" rx="5" fill="#75613d"/>
+  <rect x="336" y="152" width="69" height="13" rx="5" fill="#75613d"/>
+  <rect x="315" y="179" width="90" height="13" rx="5" fill="#75613d"/>
+</svg>

@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff5f7">
+    <meta name="description" content="鼻づまりで眠れない夜、鼻水やくしゃみで集中できない昼。春の花粉症のお悩みを、JR立花駅直結のたちばなファミリー耳鼻咽喉科クリニックへ。初診もWEB予約できます。">
+    <title>花粉症の診察・WEB予約｜たちばなファミリー耳鼻咽喉科クリニック</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="symptom-check.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="たちばなファミリー耳鼻咽喉科クリニック 花粉症案内">
+        <img class="brand-logo" src="clinic-logo.png" width="2000" height="570" alt="たちばなファミリー耳鼻咽喉科クリニック">
+      </a>
+      <nav class="header-nav" aria-label="ページ内ナビゲーション">
+        <a href="#symptoms">症状チェック</a>
+        <a href="#care">診療について</a>
+        <a href="#fees">費用・受診の流れ</a>
+        <a href="#access">アクセス</a>
+      </nav>
+      <a class="header-cta" href="https://ssc11.doctorqube.com/tachibana-ent/" target="_blank" rel="noopener noreferrer">
+        <span class="cta-icon" aria-hidden="true">↗</span> WEB予約
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <img class="hero-brand-mark" src="clinic-brand-mark.png" width="513" height="354" alt="">
+          <p class="eyebrow">花粉症・アレルギー性鼻炎｜JR立花駅直結</p>
+          <!-- 飛散状況に合わせて見出しを更新する場合も、生活の困りごとと受診で相談できることを伝える。 -->
+          <h1>鼻づまりで眠れない夜。<br><span>鼻水で集中できない昼。</span></h1>
+          <div class="hero-art">
+            <img src="clinic-consultation.jpg" width="1600" height="751" alt="診察室で医師が親子の話を聞いている様子" fetchpriority="high">
+          </div>
+          <p class="hero-lead">春の花粉症、毎日の困りごとからご相談ください。</p>
+          <p class="hero-description">いつ、何に困っているかを伺い、症状の原因を考えます。<br class="desktop-only">夜の鼻づまりや日中の眠気など、生活に合わせて治療や対策を一緒に考えます。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://ssc11.doctorqube.com/tachibana-ent/" target="_blank" rel="noopener noreferrer">
+              花粉症の診察をWEB予約 <span aria-hidden="true">→</span>
+            </a>
+            <a class="button button-quiet" href="tel:0664153387">電話で相談 <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-note"><span aria-hidden="true">✳</span> 初診もWEB予約可・24時間受付｜保険診療（適用条件による）</p>
+        </div>
+      </section>
+
+      <section class="hero-features section-wrap" aria-labelledby="hero-features-title">
+        <div class="section-heading hero-features-heading">
+          <h2 id="hero-features-title">3つの特長</h2>
+        </div>
+        <a class="hero-feature-link" href="#access-map">
+          <img src="clinic-entrance.png" width="1448" height="1086" alt="たちばなファミリー耳鼻咽喉科クリニックの入口" loading="lazy">
+          <h3>通いやすい駅直結</h3>
+          <p>JR立花駅直結、フェスタ立花北館3階。通勤・通学やお買い物の前後にも立ち寄りやすい場所です。</p>
+        </a>
+        <a class="hero-feature-link" href="#doctor-comment">
+          <img src="clinic-consultation.jpg" width="1600" height="751" alt="医師が親子の話を聞くイメージ" loading="lazy">
+          <h3>相談しやすい医師</h3>
+          <p>鼻やのどの症状はもちろん、眠りや集中への影響など、日常で困っていることもお聞かせください。</p>
+        </a>
+        <a class="hero-feature-link" href="#care">
+          <img src="clinic-care-consultation.png" width="1448" height="1086" alt="診察室で医師と治療について相談するイメージ" loading="lazy">
+          <h3>症状に合わせた診療方針</h3>
+          <p>症状が出る時間帯や使っている薬を伺い、必要な検査や生活に合わせた治療を一緒に考えます。</p>
+        </a>
+      </section>
+
+      <section class="timing" aria-labelledby="pollen-season-title">
+        <div class="timing-inner">
+          <div class="section-heading">
+            <h2 id="pollen-season-title">兵庫県の花粉飛散シーズン</h2>
+            <p>花粉症シーズンはすでに始まっています。<br>今年は例年よりも花粉の飛散量が多い見込みです。</p>
+          </div>
+          <div class="season-card">
+            <figure class="pollen-calendar">
+              <div class="pollen-calendar-scroll" tabindex="0" role="region" aria-label="年間花粉カレンダー">
+                <img src="pollen-calendar.svg" width="492" height="222" loading="lazy" alt="花粉の時期の目安。カバノキ科は1月中旬〜4月、スギは2月〜5月中旬、ヒノキは3月中旬〜5月、イネ科は4月〜10月、ブタクサは8月下旬〜10月、ヨモギは8月〜10月。">
+              </div>
+              <figcaption>樹木の花粉は冬から春にかけて、イネ科やブタクサ、ヨモギなど草の花粉は春から秋にかけて時期をずらして飛びます。飛散・開花時期の資料をもとにした目安で、地域や年により異なります。</figcaption>
+            </figure>
+            <div class="season-line"><div><strong>スギ</strong><p>早い年は2月上旬から。5月中旬頃まで観測されることがあります。</p></div></div>
+            <div class="season-line"><div><strong>ヒノキ</strong><p>早い年は3月中旬から。5月下旬頃まで観測されることがあります。</p></div></div>
+            <p class="season-card-note">飛散時期は地域・年によって異なります。</p>
+            <div class="season-sources">
+              <a href="https://web.pref.hyogo.lg.jp/iphs01/kenkokagaku/pollen_2.html">兵庫県の花粉の種類と時期</a>
+              <a href="https://www.maff.go.jp/j/pr/aff/2503/spe1_02.html">農林水産省の花粉カレンダー（イネ科の目安）</a>
+              <a href="https://jp.weathernews.com/news/57636">2027年春の飛散予想（ウェザーニューズ）</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="symptoms section-wrap" id="symptoms" aria-labelledby="symptoms-title">
+        <div class="section-heading">
+          <h2 id="symptoms-title">症状チェック</h2>
+          <p>当てはまる項目にチェックを入れてください。1項目につき1点です。</p>
+        </div>
+        <div class="symptom-grid">
+          <label class="symptom-card">
+            <input type="checkbox">
+            <span>くしゃみが何度も出たり、透明でさらさらした鼻水が続いたりしますか？</span>
+          </label>
+          <label class="symptom-card">
+            <input type="checkbox">
+            <span>鼻がつまって息がしにくかったり、口呼吸になったりしますか？</span>
+          </label>
+          <label class="symptom-card">
+            <input type="checkbox">
+            <span>目がかゆかったり、のどがイガイガしたりしますか？</span>
+          </label>
+          <label class="symptom-card">
+            <input type="checkbox">
+            <span>こうした症状で、仕事や勉強、睡眠に支障がありますか？</span>
+          </label>
+        </div>
+        <div class="symptom-result">
+          <p class="symptom-score" role="status"></p>
+          <p><strong>2点以上の方には、耳鼻咽喉科の受診をおすすめします。</strong><br>
+            症状が続く場合や日常生活に支障がある場合は、点数にかかわらずご相談ください。</p>
+          <a class="button button-primary" href="https://ssc11.doctorqube.com/tachibana-ent/" target="_blank" rel="noopener noreferrer">耳鼻咽喉科をWEB予約 <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="symptom-footnote">このチェックは受診の目安です。花粉症やアレルギー性鼻炎の診断には診察が必要です。</p>
+      </section>
+
+      <section class="survey section-wrap" id="survey" aria-labelledby="survey-title">
+        <div class="section-heading">
+          <h2 id="survey-title">「もっと早く受診すればよかった」<br>と答えた方は68%</h2>
+          <p>耳鼻科を受診した50人の回答例（ダミーデータ）</p>
+          <p>春の花粉症で困っていることや、耳鼻科に相談するまでの経緯をアンケートで伺う予定です。以下は架空の回答例です。</p>
+        </div>
+        <div class="survey-results">
+          <p class="survey-status">アンケート結果の掲載イメージ（ダミーデータ）</p>
+          <figure class="survey-chart">
+            <figcaption>春の花粉症と受診に関する回答割合</figcaption>
+            <dl class="survey-grid">
+              <div class="survey-row">
+                <dt>春の花粉症で日常生活に困っている</dt>
+                <dd><div class="survey-track"><span class="survey-bar" style="--rate: 78%">78%</span></div><small>78人／100人</small></dd>
+              </div>
+              <div class="survey-row">
+                <dt>市販薬だけで対処していた</dt>
+                <dd><div class="survey-track"><span class="survey-bar" style="--rate: 62%">62%</span></div><small>62人／100人</small></dd>
+              </div>
+              <div class="survey-row">
+                <dt>もっと早く耳鼻科を受診すればよかった</dt>
+                <dd><div class="survey-track"><span class="survey-bar" style="--rate: 68%">68%</span></div><small>34人／耳鼻科受診者50人</small></dd>
+              </div>
+            </dl>
+            <div class="survey-axis" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100%</span></div>
+          </figure>
+          <p class="survey-caption">表示は架空の回答例です。3項目目は耳鼻科を受診した人の中での割合です。</p>
+          <!-- 集計後は設問ごとの対象者、有効回答数、調査時期・方法を記載。受診後の症状の変化は調査で把握し、広告掲載の可否は別途確認する。 -->
+        </div>
+        <div class="survey-booking">
+          <h3>薬を使っていても、眠りや集中に支障があるなら</h3>
+          <p>診察では、症状が出る時間帯や、使っている市販薬について伺います。夜の鼻づまりや日中の眠気など、いちばん困っていることから、生活に合わせた対策を一緒に考えます。</p>
+        </div>
+      </section>
+
+      <section class="timing" aria-labelledby="timing-title">
+        <div class="timing-inner">
+          <div class="timing-copy">
+            <h2 id="timing-title">花粉症は、早期対策がいちばん。<br><span>お早めにご相談ください！</span></h2>
+            <p>鼻がつまって夜に何度も目が覚める。くしゃみや鼻水で仕事や勉強に集中しにくい。日常生活に影響が出ているときは、受診の目安です。</p>
+            <p>毎年症状が出る方は、飛散前や症状が軽いうちにご相談ください。早めに薬を使い始める初期療法で、シーズン中の症状を軽くできる場合があります。</p>
+            <p><a class="inline-link" href="https://www.env.go.jp/press/110679.html">参考　環境省「花粉症環境保健マニュアル」</a></p>
+            <a class="button button-primary" href="https://ssc11.doctorqube.com/tachibana-ent/" target="_blank" rel="noopener noreferrer">花粉症の診察をWEB予約 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="care section-wrap" id="care">
+        <div class="section-heading">
+          <h2>薬を使っても、症状が続く方へ</h2>
+          <p>市販薬や他の医療機関で処方された薬を使っていても、十分な効果を感じられない方も、お気軽にご相談ください！</p>
+        </div>
+        <div class="care-consultation-layout">
+          <img class="care-consultation-photo" src="clinic-care-consultation.png" width="1448" height="1086" alt="診察室で女性医師に相談する親子のイメージ" loading="lazy">
+          <div class="care-consultation-cards">
+            <article class="option-card"><h3>いま使っている薬をお聞きします</h3><p>市販薬や他院で処方された薬の名前と、使っても続いている症状をお伝えください。お薬手帳や薬の箱の写真があると確認しやすくなります。</p></article>
+            <article class="option-card"><h3>症状と生活に合わせて治療を考えます</h3><p>鼻やのどの状態を確認し、検査が必要かを判断します。運転や仕事で眠気を避けたい方も、診察時にご相談ください。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="allergy-options">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <h2>原因を調べる検査から、<br class="mobile-only">治療の選択肢まで。</h2>
+            <p>症状や年齢、採血への不安も伺いながら、検査・治療を一緒に考えます。</p>
+          </div>
+          <div class="option-grid">
+            <article class="option-card test-card">
+              <h3>アレルギー検査</h3>
+              <p class="option-intro">原因が気になる方には、診察のうえでアレルギー検査をご案内します。</p>
+              <div class="test-method">
+                <span>指先から少量採血</span>
+                <h4>ドロップスクリーン検査</h4>
+                <p>41項目のアレルゲンを調べます。</p>
+              </div>
+              <div class="test-method">
+                <span>腕から採血</span>
+                <h4>View39</h4>
+                <p>39項目の代表的なアレルゲンを調べます。</p>
+              </div>
+              <a class="option-link" href="https://tachibana-ent.com/%E3%82%A2%E3%83%AC%E3%83%AB%E3%82%AE%E3%83%BC%E6%A4%9C%E6%9F%BB" target="_blank" rel="noopener noreferrer">検査について詳しく見る <span>↗</span></a>
+            </article>
+            <article class="option-card treatment-card">
+              <h3>症状や原因に合わせた治療</h3>
+              <div class="treatment-option">
+                <span class="treatment-icon">＋</span>
+                <div><h4>薬物療法</h4><p>抗ヒスタミン薬や抗ロイコトリエン薬などの内服薬、点鼻薬を症状に合わせてご提案します。</p></div>
+              </div>
+              <div class="treatment-option">
+                <span class="treatment-icon">＋</span>
+                <div><h4>舌下免疫療法</h4><p>スギ花粉症・ダニによるアレルギー性鼻炎が対象です。適応や開始時期は診察でご相談ください。</p></div>
+              </div>
+              <a class="option-link" href="https://tachibana-ent.com/%E3%82%A2%E3%83%AC%E3%83%AB%E3%82%AE%E3%83%BC%E6%80%A7%E9%BC%BB%E7%82%8E%E3%80%81%E8%8A%B1%E7%B2%89%E7%97%87" target="_blank" rel="noopener noreferrer">花粉症の診療について詳しく見る <span>↗</span></a>
+            </article>
+          </div>
+          <p class="options-note">検査・治療の内容は、症状や診察結果により異なります。詳しくは医師にご相談ください。</p>
+          <aside id="doctor-comment" class="doctor-comment" aria-labelledby="doctor-comment-title">
+            <figure class="doctor-comment-photo">
+              <img src="clinic-care-consultation.png" width="1448" height="1086" alt="医師が診察室で相談を受ける様子のイメージ" loading="lazy">
+              <figcaption>医師写真の掲載イメージ</figcaption>
+            </figure>
+            <div>
+              <p class="doctor-comment-label">医師コメントの掲載イメージ（仮原稿）</p>
+              <div class="doctor-profile">
+                <p><strong>山田 花子</strong> 医師 <small>（架空のプロフィール）</small></p>
+                <dl>
+                  <dt>経歴例</dt>
+                  <dd>大学病院の耳鼻咽喉科、市中病院を経て、地域のクリニックで耳鼻咽喉科診療を担当。</dd>
+                </dl>
+              </div>
+              <h3 id="doctor-comment-title">診察では、生活で困っていることからお聞きします</h3>
+              <p>「鼻づまりで夜に目が覚める」「薬を飲むと日中の眠気が気になる」など、普段の生活で困っていることをお聞かせください。症状が出る時間帯や、これまで使った薬も伺い、必要な検査や、生活に合わせた治療・対策を一緒に考えます。</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+
+      <section class="visit-guide section-wrap" id="fees">
+        <div class="section-heading">
+          <h2>診療費用の目安</h2>
+          <p>健康保険が適用される場合、自己負担額は負担割合と診察・検査・処方の内容で異なります。</p>
+        </div>
+        <div class="option-grid">
+          <article class="option-card"><h3>初診・診察</h3><p>初診料または再診料に加え、診察内容に応じた費用がかかります。処方がある場合は、薬局での費用もご確認ください。</p></article>
+          <article class="option-card test-card"><h3>アレルギー検査</h3><p>検査関連費用は、保険適用・3割負担の場合 <strong class="fee-amount">4,840円</strong> です。初診料・再診料などは別途かかります。</p><a class="option-link" href="https://tachibana-ent.com/アレルギー検査">当院の検査費用のご案内 →</a></article>
+        </div>
+      </section>
+
+      <section class="visit-flow" id="flow">
+        <div class="section-wrap">
+          <div class="section-heading"><h2>受診の流れ</h2></div>
+          <ol class="visit-steps">
+            <li><strong>WEB予約・問診</strong><p>予約メニューから日時を選び、WEB問診をご入力ください。</p></li>
+            <li><strong>ご来院・受付</strong><p>マイナ保険証または資格確認書をお持ちください。お薬手帳など、お使いの薬が分かるものもあると便利です。</p></li>
+            <li><strong>診察・必要な検査</strong><p>症状を伺い、診察します。必要に応じてアレルギー検査をご案内します。</p></li>
+            <li><strong>治療のご案内</strong><p>診察結果をお伝えし、必要に応じてお薬を処方します。</p></li>
+          </ol>
+          <div class="visit-booking"><a class="button button-primary" href="https://ssc11.doctorqube.com/tachibana-ent/" target="_blank" rel="noopener noreferrer">花粉症の診察をWEB予約 <span aria-hidden="true">→</span></a></div>
+        </div>
+      </section>
+      <section class="faq section-wrap">
+        <div class="faq-intro">
+          <h2>受診前の<br>よくあるご質問</h2>
+          <p>迷ったときは、まずご相談ください。</p>
+          <a class="text-link" href="https://tachibana-ent.com/" target="_blank" rel="noopener noreferrer">クリニック公式サイト <span>↗</span></a>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary><span class="faq-q">Q</span> 花粉症か風邪かわからないのですが、受診できますか？<span class="faq-toggle"></span></summary>
+            <p>はい。症状や経過を伺い、必要な診察を行います。鼻水やくしゃみなど、気になる症状があればご相談ください。</p>
+          </details>
+          <details>
+            <summary><span class="faq-q">Q</span> 症状が出る前でも相談できますか？<span class="faq-toggle"></span></summary>
+            <p>毎年同じ時期につらくなる方は、症状が出る前や軽いうちのご相談も可能です。治療を始めるタイミングは、症状や状況に応じて医師とご相談ください。</p>
+          </details>
+          <details>
+            <summary><span class="faq-q">Q</span> 子どもの鼻水やくしゃみも診てもらえますか？<span class="faq-toggle"></span></summary>
+            <p>お子さまの耳・鼻・のどの症状も診療しています。年齢や症状に応じて対応しますので、気になることがあればご相談ください。</p>
+          </details>
+          <details>
+            <summary><span class="faq-q">Q</span> 花粉の季節以外でもアレルギー検査はできますか？<span class="faq-toggle"></span></summary>
+            <p>はい。花粉の季節以外でも検査できます。検査方法は症状や年齢などを伺い、診察のうえでご案内します。</p>
+          </details>
+          <details>
+            <summary><span class="faq-q">Q</span> 舌下免疫療法は誰でも受けられますか？<span class="faq-toggle"></span></summary>
+            <p>年齢や健康状態などにより対象とならない場合があります。適応や開始時期について、まずは診察でご相談ください。</p>
+          </details>
+          <details>
+            <summary><span class="faq-q">Q</span> 初診でもWEB予約できますか？<span class="faq-toggle"></span></summary>
+            <p>はい。WEB予約ページの「予約をとる」からお進みください。予約後は「簡易問診」からWEB問診をご入力ください。</p>
+          </details>
+          <details>
+            <summary><span class="faq-q">Q</span> アレルギー検査は必要ですか？<span class="faq-toggle"></span></summary>
+            <p>症状や経過を伺い、検査が必要かを診察で判断します。採血が不安な方はお伝えください。</p>
+          </details>
+          <details>
+            <summary><span class="faq-q">Q</span> 薬で眠くなるのが心配です。<span class="faq-toggle"></span></summary>
+            <p>眠気が出にくい薬もあります。運転の予定や、以前飲んだ薬で眠くなったことがあれば診察時にお伝えください。</p>
+          </details>
+        </div>
+      </section>
+
+
+
+      <section class="reasons clinic-intro" aria-labelledby="clinic-intro-title">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <h2 id="clinic-intro-title">尼崎・立花で、<br class="mobile-only">ご家族で相談できる耳鼻咽喉科</h2>
+          </div>
+          <div class="clinic-features">
+            <article>
+              <img src="clinic-monitor-explanation.jpg" width="960" height="540" alt="医師がモニターを示しながら説明するイメージ" loading="lazy">
+              <div>
+                <h3>モニターを一緒に見ながら説明</h3>
+                <p>必要に応じて内視鏡などで確認し、画像を一緒に見ながら鼻やのどの状態をお伝えします。</p>
+              </div>
+            </article>
+            <article>
+              <img src="clinic-care-consultation.png" width="1448" height="1086" alt="親子で診察を受けるイメージ" loading="lazy">
+              <div>
+                <h3>お子さまから大人まで診療</h3>
+                <p>ご家族でご相談いただけます。院内はバリアフリーで、ベビーカーでもお越しいただけます。</p>
+              </div>
+            </article>
+            <article>
+              <img src="clinic-entrance.png" width="1448" height="1086" alt="たちばなファミリー耳鼻咽喉科クリニックの入口" loading="lazy">
+              <div>
+                <h3>JR立花駅直結</h3>
+                <p>フェスタ立花北館3階にあります。通勤・通学やお買い物の前後にも立ち寄れます。</p>
+              </div>
+            </article>
+            <article>
+              <img src="clinic-online-booking.jpg" width="960" height="540" alt="スマートフォンで受診予約をするイメージ" loading="lazy">
+              <div>
+                <h3>WEB予約・WEB問診に対応</h3>
+                <p>初診の方もスマートフォンから24時間予約できます。来院前にWEB問診をご入力いただけます。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="access section-wrap" id="access">
+        <div class="access-heading">
+          <h2>たちばなファミリー<br>耳鼻咽喉科クリニック</h2>
+          <p class="access-catch">JR立花駅直結。<br>フェスタ立花北館 3F</p>
+          <iframe id="access-map" class="access-map" src="https://maps.google.com/maps?q=%E5%85%B5%E5%BA%AB%E7%9C%8C%E5%B0%BC%E5%B4%8E%E5%B8%82%E4%B8%83%E6%9D%BE%E7%94%BA1-2-1-302%E3%81%9F%E3%81%A1%E3%81%B0%E3%81%AA%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E8%80%B3%E9%BC%BB%E5%92%BD%E5%96%89%E7%A7%91%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF&amp;z=16&amp;output=embed" title="たちばなファミリー耳鼻咽喉科クリニックの地図" width="450" height="280" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <a class="map-link" href="https://maps.google.co.jp/maps?q=%E5%85%B5%E5%BA%AB%E7%9C%8C%E5%B0%BC%E5%B4%8E%E5%B8%82%E4%B8%83%E6%9D%BE%E7%94%BA1-2-1-302%E3%81%9F%E3%81%A1%E3%81%B0%E3%81%AA%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E8%80%B3%E9%BC%BB%E5%92%BD%E5%96%89%E7%A7%91%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF&z=16" target="_blank" rel="noopener noreferrer">Google Mapsで見る <span>↗</span></a>
+        </div>
+        <div class="access-details">
+          <div class="access-row"><span>住所</span><p>〒660-0052<br>兵庫県尼崎市七松町1-2-1-302<br>フェスタ立花北館 3F</p></div>
+          <div class="access-row"><span>診療科目</span><p>耳鼻咽喉科・アレルギー科</p></div>
+          <div class="access-row"><span>交通案内</span><p>JR立花駅直結・駐車場あり<br><a class="inline-link" href="https://tachibana-ent.com/" target="_blank" rel="noopener noreferrer">クリニック公式サイト →</a></p></div>
+          <div class="access-row"><span>電話</span><p><a href="tel:0664153387">06-6415-3387</a></p></div>
+          <div class="access-row"><span>診療時間</span><p>午前 9:00〜13:00（月〜土）<br>午後 15:00〜19:30（月〜水）、14:00〜17:00（木）<br>金曜・土曜は診療日・時間が変わる場合があります。<br><a class="inline-link" href="https://ssc11.doctorqube.com/tachibana-ent/" target="_blank" rel="noopener noreferrer">最新の診療予定はWEB予約で確認 →</a></p></div>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <div class="final-cta-inner">
+          <span class="final-spark spark-left">✳</span>
+          <h2>眠りや集中を妨げる鼻症状、<br><span>耳鼻科でご相談ください。</span></h2>
+          <p>花粉症のこと、まずはお気軽にご相談ください。</p>
+          <a class="button button-on-blue" href="https://ssc11.doctorqube.com/tachibana-ent/" target="_blank" rel="noopener noreferrer">WEB予約はこちら <span aria-hidden="true">↗</span></a>
+          <a class="final-phone" href="tel:0664153387">お電話でのお問い合わせ　06-6415-3387</a>
+          <span class="final-spark spark-right">✳</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="https://tachibana-ent.com/" target="_blank" rel="noopener noreferrer"><img class="brand-logo" src="clinic-logo.png" width="2000" height="570" alt="たちばなファミリー耳鼻咽喉科クリニック公式サイト"></a>
+      <p>© Tachibana Family ENT Clinic</p>
+      <p class="medical-note">掲載内容は一般的な情報です。症状や治療には個人差があります。診察のうえ、医師が適切な治療をご提案します。</p>
+    </footer>
+
+    <div class="mobile-cta">
+      <a href="tel:0664153387" class="mobile-phone">☎ <span>電話</span></a>
+      <a href="https://ssc11.doctorqube.com/tachibana-ent/" target="_blank" rel="noopener noreferrer" class="mobile-book">WEB予約はこちら <span>→</span></a>
+    </div>
+  </body>
+</html>
